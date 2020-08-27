@@ -4,9 +4,11 @@ The home page of the FoodEx2 Smart Coding Application allows you to interact wit
 
    ![Start](images/home/home.png)
 
-More specifically in the Home page it is possible to write down the description, in English, of the food/feed that the user would like to encode during the sampling phase. Once the description has been inserted, in the _input-component_, click on the **GET CODE** button situated just aside it. This, will make a call to the backend passing the description given in unput and hence the models will return the terms which are more related with it. The FoodEx2 terms returned are than used on the home page to fill in the _baseterm-component_ and the _facet-component_.
+More specifically in the Home page it is possible to write down the description, in English, of the food/feed that the user would like to encode during the sampling phase. Once the description has been inserted, in the _input-component_, click on the **GET CODE** button situated just aside it. 
 
    ![Start](images/home/insert-free-text.png)
+   
+This, will make a call to the backend passing the description given in input and hence the models will return the terms which are more related with it. The FoodEx2 terms, returned, are than used on the home page to fill in the _baseterm-component_ and the _facet-component_.
 
 Each term contains the following attributes:
 * English name,
@@ -26,13 +28,13 @@ _Please note that the suggested codes may change over time after updating the da
 
 When you select a base term, a _blue_ background color is applied to the tag. Instead, when you select a facet, a _green_ background color is chosen. Please note that, unlike facets, only a single base term can be selected. Each time an interaction with the base term and the facet components is performed, the underlying component, called _overview-component_, is updated showing the selections made. 
 
-_Please note that this component is very useful especially when making multiple facet selections through the various categories; this because to each facet tag it is also specified the category to which is applied._
-
    ![Start](images/home/overview-and-code-viewer.png)
 
-Once you are satisfied with your selections, copy the final generated FoodEx2 code that can be sent directly.
+_Please note that this component is very useful especially when making multiple facet selections through the various categories; this because to each facet tag it is also specified the category to which is applied._
 
-_Please note that, since the application is at an early stages of development, it is strongly recommended to check the terms generated with FoodEx2 SCA by using the [Interpreting and checking tool](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)._
+Once you are satisfied with your selections, copy the final generated FoodEx2 code that can be submitted.
+
+_Please note that, since the application is at an early stages of development, it is **strongly recommended** to check the terms generated with FoodEx2 SCA by using the [Interpreting and checking tool](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)._
 
 <p align="right">
    <a href="Settings-Page">Next</a>
