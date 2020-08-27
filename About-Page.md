@@ -1,6 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-<h1>Wiki pages under review!</h1> 
+On the About page you can find various useful information such as: version of FoodEx2 SCA, link to github, EFSA website and FAQ page.
 
 <p align="right">
    <a href="Login-Page">Next</a>
