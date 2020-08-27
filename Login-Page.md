@@ -6,5 +6,5 @@
    <a href="General-Tips">Next</a>
 </p>
 <p align="right">
-   <a href="How-to-use">Previous</a>
+   <a href="About-Page">Previous</a>
 </p>
