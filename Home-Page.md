@@ -2,7 +2,9 @@
 
 The home page of the FoodEx2 Smart Coding Application allows you to interact with the main components of the tool (check the related [page](https://github.com/openefsa/foodex2-sca-frontend#web-components) for further information on the various components).
 
+<kbd>
    ![Start](images/home/home.png)
+</kbd>
 
 More specifically in the Home page it is possible to write down the description, in English, of the food/feed that the user would like to encode during the sampling phase. Once the description has been inserted, in the _input-component_, click on the **GET CODE** button situated just aside it. 
 
