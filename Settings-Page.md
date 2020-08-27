@@ -18,9 +18,7 @@ _Please note that the state of the parameters listed above are saved automatical
 <h2>Language</h2>
 Changing this parameter allows you to enter a description and get FoodEx2 suggestions in the selected language. 
 
-_Please note that the user interface remains in English._
-
-_**Please note that the application does not allow the selection of languages other than English as still under development; please refer to the [Latest changes](Latest-changes) page to know when this functionality will be available.**_
+_**Please note that the user interface remains in English and that the application does not allow the selection of languages other than English as still under development; please refer to the [Latest changes](Latest-changes) page to know when this functionality will be available.**_
 
 <h2>Threshold results</h2>
 This setting allows you to change the minimum threshold percentage that the terms must have in order to be suggested on the application. To change this parameter, slide the cursor horizontally or change it manually through the input field located on the right side of the slider.
