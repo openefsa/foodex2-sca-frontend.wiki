@@ -1,5 +1,5 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
-* [Introduction](https://github.com/openefsa/foodex2-sca-frontend/wiki)
+* [Introduction](https://github.com/openefsa/foodex2-sca-frontend/wiki/Introduction)
 * [Requirements](https://github.com/openefsa/foodex2-sca-frontend/wiki/Requirements)
 * [How to use](https://github.com/openefsa/foodex2-sca-frontend/wiki/How-to-use)
   * [Home page](https://github.com/openefsa/foodex2-sca-frontend/wiki/Home-Page)
