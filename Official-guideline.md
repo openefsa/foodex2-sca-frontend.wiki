@@ -3,7 +3,7 @@
 <h1>Wiki pages under review!</h1> 
 
 <p align="right">
-   <a href="Latest-changes">Next</a>
+   <a href="FAQ">Next</a>
 </p>
 <p align="right">
    <a href="General-tips">Previous</a>

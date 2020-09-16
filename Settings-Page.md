@@ -36,8 +36,8 @@ This parameter allows you to enable or disable the automatic selection of the fa
 _**As for the auto base term selection, this feature does not limit the modification of the selection but, in any case, it is strictly recommended to review the auto selected terms.**_
 
 <p align="right">
-   <a href="About-Page">Next</a>
+   <a href="About-page">Next</a>
 </p>
 <p align="right">
-   <a href="Home-Page">Previous</a>
+   <a href="Home-page">Previous</a>
 </p>

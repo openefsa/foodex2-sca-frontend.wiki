@@ -8,5 +8,5 @@ _Please note that this feature is currently dedicated to a limited number of use
    <a href="General-Tips">Next</a>
 </p>
 <p align="right">
-   <a href="About-Page">Previous</a>
+   <a href="About-page">Previous</a>
 </p>

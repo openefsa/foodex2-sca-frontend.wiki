@@ -6,7 +6,7 @@ The home page of the FoodEx2 Smart Coding Application allows you to interact wit
    <img src="images/home/home">
 </kbd>
 
-More specifically in the Home page it is possible to write down the description, in English, of the food/feed that the user would like to encode during the sampling phase. Once the description has been inserted, in the _input-component_, click on the **GET CODE** button situated just aside it. 
+More specifically in the Home page it is possible to write down the description, in English, of the food that the user would like to encode during the sampling phase. Once the description has been inserted, in the _input-component_, click on the **GET CODE** button situated just aside it. 
 
 <kbd>
    <img src="images/home/input">
@@ -45,8 +45,8 @@ Once you are satisfied with your selections, copy the final generated FoodEx2 co
 _Please note that, since the application is at an early stages of development, it is **strongly recommended** to check the terms generated with FoodEx2 SCA by using the [Interpreting and checking tool](https://github.com/openefsa/Interpreting-and-Checking-Tool/wiki)._
 
 <p align="right">
-   <a href="Settings-Page">Next</a>
+   <a href="Settings-page">Next</a>
 </p>
 <p align="right">
-   <a href="How-to-use">Previous</a>
+   <a href="Introduction">Previous</a>
 </p>

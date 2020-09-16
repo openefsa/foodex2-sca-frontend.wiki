@@ -7,8 +7,8 @@ On the About page you can find various useful information such as: version of Fo
 </kbd>
 
 <p align="right">
-   <a href="Login-Page">Next</a>
+   <a href="Login-page">Next</a>
 </p>
 <p align="right">
-   <a href="Settings-Page">Previous</a>
+   <a href="Settings-page">Previous</a>
 </p>

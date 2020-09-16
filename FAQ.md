@@ -3,5 +3,5 @@
 <h1>Wiki pages under review!</h1> 
 
 <p align="right">
-   <a href="Latest-changes">Previous</a>
+   <a href="Official-guideline">Previous</a>
 </p>

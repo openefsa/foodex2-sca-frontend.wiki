@@ -1,21 +1,30 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 
-<h2>The FoodEx2 system</h2>
-EFSA has developed a standardised food classification and description system called FoodEx2 (version 2 of the EFSA Food classification and description system for exposure assessment).
+The FoodEx2 Smart Coding Application is developed by EFSA (Data Unit) and aims to simplify and accelerate the coding process in FoodEx2 during the sampling phase. This application consists mainly of two parts: 
+1) the front-end: used to show data to end users in a simplified way allowing the easy interaction;
+2) the back-end: which exposes the functionality and logic of the models through the API.
 
-The system consists of descriptions of a large number of individual food items aggregated into food groups and broader food categories in a hierarchical parent-child relationship.
+<h3>Access the application</h3>
+To access the web application click on the following [link](). This will redirect you to the FoodEx2 SCA home page. From the home page you can navigate between the different available pages through the left drawer which can be enabled by clicking on the burger menu located in the top left corner of the screen.
 
-Central to the system is a core list of food items or generic food descriptions that represent the minimum level of detail needed for intake or exposure assessments. More detailed terms can be found on the "extended list". A parent-child relationship exists between a core list food item and its related extended list food items. The terms of the core and extended list may be aggregated in different ways according to the needs of the different food safety domains.
+<kbd>
+   <img src="images/drawer">
+</kbd>
 
-The current version has seven hierarchies: five domain-specific and a general purpose one available for the users, and a service hierarchy for the management of the terminology. Facets are used to add further detail to the information provided by the food list term. Facets are collections of additional terms describing properties and aspects of foods from various perspectives.
+From any page, you can return to the home simply by clicking on the home button located in the upper right corner of the screen, as shown in the image below:
 
-EFSA has established a collaboration for the use of FoodeEx2 with several institutions. Among these, the Food and Agriculture Organisation (FAO) of the United Nations and the Friedman School of Nutrition Science and Policy at Tufts University.
+<kbd>
+   <img src="images/home-button">
+</kbd>
 
-Fur further information check the [EFSA data standardisation](https://www.efsa.europa.eu/en/data/data-standardisation) page.
+<h3>Before start coding </h3>
+Before you start coding in FoodEx2, make sure that you meet the requirements listed in the dedicated [page](Requirements). In addition, it is suggested to set the parameters in the [settings page](Settings-page) according to your needs. Be careful, however, that these parameters change the behavior of the application. In addition, it should be noted that FoodEx2 SCA has a **feedbacks engine function**, which allows the submission of feedbacks to the backend system (check the [General tips](General-tips) page for further information). This feature is currently limited to a restricted number of users and therefore requires a [login](Login-page).
 
-<h2>Why FoodEx2 Smart Coding Application?</h2>
-The FoodEx2 system, as briefly described above, contains a series of information and complications that requires some familiarity with it. This requires, most of the time, a certain amount of user experience in order to be able to code terms correctly. It is for this reason that EFSA, more specifically Data Unit, thought to create FoodEx2 Smart Coding Application (SCA). This new web platform aims to help data providers, especially the less experienced ones, to code in FoodEx2 according to a more user friendly approach. In fact, FoodEx2 SCA make use of artificial intelligence, more precisely Natural Language Processing (NLP) techniques, to analyze and then suggest the FoodEx2 codes that best fit a certain description of food and/or feed. This is possible thanks to the large amount of historical data, sent by the data providers and collected by EFSA. These data have been used to train the convolutional neural network [SpaCy]() models that are able, to create a probabilistic logic based on the description, in English, and through the similarity understand and hence suggest the most appropriate terms for the description given in input. In addition, since all the training dataset have been corrected by EFSA, all the models makes a generalisation on how the data providers usually submit data to efsa, implying that the code suggested are, implicitly, following the business rules (note that this is mostly valid for single term and not combination of baseterm and facets since this depends on the user's interaction). 
+Continue with the guide by clicking on the "Next" link below.
 
 <p align="right">
-   <a href="Requirements">Next</a>
+   <a href="Home-page">Next</a>
+</p>
+<p align="right">
+   <a href="Home">Previous</a>
 </p>
