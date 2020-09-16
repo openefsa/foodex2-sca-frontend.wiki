@@ -4,7 +4,7 @@ The FoodEx2 Smart Coding Application is developed by EFSA (Data Unit) and aims t
 1) the front-end: used to show data to end users in a simplified way allowing the easy interaction;
 2) the back-end: which exposes the functionality and logic of the models through the API.
 
-<h3>Access the application</h3>
+### Access the application
 To access the web application click on the following [link](). This will redirect you to the FoodEx2 SCA home page. From the home page you can navigate between the different available pages through the left drawer which can be enabled by clicking on the burger menu located in the top left corner of the screen.
 
 <kbd>
@@ -17,7 +17,7 @@ From any page, you can return to the home simply by clicking on the home button 
    <img src="images/home-button">
 </kbd>
 
-<h3>Before start coding </h3>
+### Before start coding 
 Before you start coding in FoodEx2, make sure that you meet the requirements listed in the dedicated [page](Requirements). In addition, it is suggested to set the parameters in the [settings page](Settings-page) according to your needs. Be careful, however, that these parameters change the behavior of the application. In addition, it should be noted that FoodEx2 SCA has a **feedbacks engine function**, which allows the submission of feedbacks to the backend system (check the [General tips](General-tips) page for further information). This feature is currently limited to a restricted number of users and therefore requires a [login](Login-page).
 
 Continue with the guide by clicking on the "Next" link below.

@@ -15,22 +15,22 @@ More specifically, it is possible to perform the following actions:
 _Please note that the state of the parameters listed above are saved automatically on the browser's memory and are restored when refreshing the page or accessing the application._
 
 
-<h2>Language</h2>
+## Language
 Changing this parameter allows you to enter a description and get FoodEx2 suggestions in the selected language. 
 
 _**Please note that the user interface remains in English and that the application does not allow the selection of languages other than English as still under development; please refer to the [Latest changes](Latest-changes) page to know when this functionality will be available.**_
 
-<h2>Threshold results</h2>
+## Threshold results
 This setting allows you to change the minimum threshold percentage that the terms must have in order to be suggested on the application. To change this parameter, slide the cursor horizontally or change it manually through the input field located on the right side of the slider.
 
 _**Please note that the threshold percentage is set to 5% by default and can vary from a minimum of 1% to a maximum of 99%.**_
 
-<h2>Auto select base term</h2>
+## Auto select base term
 This parameter allows you to enable or disable the automatic selection of the base term with the highest decision percentage (found in first position in the list of suggested base terms). 
 
 _**It is suggested to activate this feature as it does not limit the modification of the selection.**_
 
-<h2>Auto select facets [BETA]</h2>
+## Auto select facets [BETA]
 This parameter allows you to enable or disable the automatic selection of the facets with the highest decision percentage. The higher decision percentage is met only when the facet category and the facet/s in it have all an accuracy higher than 50%. This functionality, in BETA version, is under evaluation and hence possible updates may come up with next versions. 
 
 _**As for the auto base term selection, this feature does not limit the modification of the selection but, in any case, it is strictly recommended to review the auto selected terms.**_
