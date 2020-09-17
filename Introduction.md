@@ -18,7 +18,7 @@ From any page, you can return to the home simply by clicking on the home button 
 </kbd>
 
 ### Before start coding 
-Before you start coding in FoodEx2, it is suggested to set the parameters in the [settings page](Settings-page) according to your needs. Be careful, however, that these parameters change the behavior of the application. In addition, it should be noted that FoodEx2 SCA has a **feedbacks engine function**, which allows the submission of feedbacks to the backend system (check the [General tips](General-tips) page for further information). This feature is currently limited to a restricted number of users and therefore requires a [login](Login-page).
+Before you start coding in FoodEx2, make sure that you meet the requirements listed in the dedicated [page](Requirements). In addition, it is suggested to set the parameters in the [settings page](Settings-page) according to your needs. Be careful, however, that these parameters change the behavior of the application. In addition, it should be noted that FoodEx2 SCA has a **feedbacks engine function**, which allows the submission of feedbacks to the backend system (check the [General tips](General-tips) page for further information). This feature is currently limited to a restricted number of users and therefore requires a [login](Login-page).
 
 
 <p align="right">

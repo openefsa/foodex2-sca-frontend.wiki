@@ -1,5 +1,6 @@
 ![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
 * [Home](Home)
+* [Requirements](Requirements)
 * [Introduction](Introduction)
   * [Home page](Home-page)
   * [Settings page](Settings-page)

@@ -12,7 +12,7 @@ More specifically in the Home page it is possible to write down the description,
    <img src="images/home/input">
 </kbd>
    
-This, will make a call to the backend passing the description given in input and hence the models will return the terms which are more related with it. The FoodEx2 terms, returned, are than used on the home page to fill in the _baseterm-component_ and the _facet-component_.
+This, will make a call to the back-end passing the description given in input and hence the models will return the terms which are more related with it. The FoodEx2 terms, returned, are than used on the home page to fill in the _baseterm-component_ and the _facet-component_.
 
 Each term contains the following attributes:
 * English name,
@@ -30,7 +30,7 @@ _Please note that in order to see the term's attributes a compatible browser nee
 
 Now it is possible to select/unselect the terms available on the list in order to get the most appropriate FoodEx2 final code. 
 
-_Please note that the suggested codes may change over time after updating the data used for training the models on backend; therefore, the tool, has the sole purpose of simplifying and speeding up the coding process but is not able, at this stage, to make a correctness assessment of the final FoodEx2 code. In addition, it is the user's responsibility to provide an accurate description in order to obtain the most appropriate terms (a misspelled or a poorly/too accurate description may suggest terms not inherent to the context)._
+_Please note that the suggested codes may change over time after updating the data used for training the models on back-end; therefore, the tool, has the sole purpose of simplifying and speeding up the coding process but is not able, at this stage, to make a correct assessment of the final FoodEx2 code. In addition, it is the user's responsibility to provide an accurate description in order to obtain the most appropriate terms (a misspelled or a poorly/too accurate description may suggest terms not inherent to the context)._
 
 When you select a base term, a _blue_ background color is applied to the tag. Instead, when you select a facet, a _green_ background color is chosen. Please note that, unlike facets, only a single base term can be selected. Each time an interaction with the base term and the facet components is performed, the underlying component, called _overview-component_, is updated showing the selections made. 
 
