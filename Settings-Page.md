@@ -1,4 +1,5 @@
-![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
+
 
 The settings page of the FoodEx2 Smart Coding Application allows you to set up different parametrs of the tool.
 

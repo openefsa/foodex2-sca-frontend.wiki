@@ -1,4 +1,5 @@
-![European Food Safety Authority](http://www.efsa.europa.eu/profiles/efsa/themes/responsive_efsa/logo.png)
+![European Food Safety Authority](https://www.efsa.europa.eu/themes/custom/efsa_theme/logo.svg)
+
 
 ## Get better suggestions
 In order to obtain more accurate FoodEx2 codes we suggest you to insert a compact description without spelling errors. in addition, the insertion of words in singular/plural form can modify the results obtained; therefore, it is recommended to try to modify these words in case the suggestions given are not satisfactory.
