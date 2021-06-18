@@ -19,5 +19,5 @@ _Please note that a compact and error-free description with its correct FoodEx2 
    <a href="Official-Guideline">Next</a>
 </p>
 <p align="right">
-   <a href="Login-page">Previous</a>
+   <a href="introduction">Previous</a>
 </p>
